@@ -60,6 +60,7 @@
   	float: left;
   	margin: 20px;
   }
+
   </style>
 
 <body style = "padding: 0px; margin: 0px;">
@@ -68,22 +69,62 @@
 	<div id = banner style = "width: 800px; height: 150px; margin-left: auto; margin-right: auto; margin-top: 10px; margin-bottom: -10px; border:4px inset rgb(0,255,255,0.25); background-color: rgb(0,0,0); border-radius: 15px 15px 0 0;">
 		<a href="/index.html"><img src="/images/banner.png" height = 165></a>
 	</div>
-	<div style = "width: 800px; height: 800px; margin-left: auto; margin-right: auto; margin-top: 10px; border: 4px inset rgb(0,255,255,0.25); background-color: rgb(255,255,255,0.1); border-radius: 0 0 15px 15px;">
+	<div style = "width: 800px; height: fit-content; margin-left: auto; margin-right: auto; margin-top: 10px; border: 4px inset rgb(0,255,255,0.25); background-color: rgb(255,255,255,0.1); border-radius: 0 0 15px 15px;">
 		<h1 style="text-align: center;">BluGlu Battlegrounds 3</h1>
-		<div id = video style="width: 600px; height: 424px; margin-left: auto; margin-right: auto; margin-top: 10px; border: 4px inset rgb(0,255,255,0.25);">
-			<video width=600 controls>
-				<source src="https://files.catbox.moe/r5brre.mp4" type="video/mp4">
+		<div style="width: fit-content; height: fit-content; margin-left: auto; margin-right: auto; margin-top: 10px;  margin-bottom: 10px; border: 4px inset rgb(0,255,255,0.25);">
+			<video id = video width=600 controls style = "margin-bottom: -2px;">
 			</video>
 		</div>
-		<br><hr>
+		<div style="width: fit-content; margin-left: auto; margin-right: auto;">
+			<button type="button" onclick="cycleLink(-1)">Last</button>
+			<button type="button" onclick="cycleLink(1)">Next</button>
+		</div>
+		<hr>
 		<p>
 			This is <b><i>BluGlu Battlegrounds 3</i></b> (shortened to BGB3), which is the third installment of the BluGlu Battlegrounds series of fighting games I am making.<br>
 			BGB3 is made using <b><a href="https://www.love2d.org/">LÖVE</a></b>, which is an amazing game development tool. It easily outclasses scratch in every regard.<br>
 			<br>
 			BGB3 will contain many of my and my friends' OCs as playable fighters. That said, BGB3 will not release yet! Patience is key.<br>
 			<br>
-			BGB3 is my <i>first game</i> made in Love2D that I'm wanting to share publically. More will be on the way!
+			BGB3 is my <i>first game</i> made in Love2D that I'm wanting to share publicly. More will be on the way!
 		</p>
+		<hr>
+		<h2 style="text-align: center;">Gallery</h2>
+		<div style="width: fit-content; margin-left: auto; margin-right: auto;">
+			<img src="bgb3gallery/depiskin.webp" height=200>
+			<img src="bgb3gallery/malacoskin.webp" height=200>
+		</div>
+		<div style="width: fit-content; margin-left: auto; margin-right: auto;">
+			<img src="bgb3gallery/depidomain.png" height=350>
+		</div>
+		<br>
 	</div>
+
+	<script>
+		// cycle through video links to display
+		let links = [
+			"https://files.catbox.moe/t9t991.mp4",
+			"https://files.catbox.moe/r5brre.mp4"
+		]
+		let index = 0
+		let videoDiv = document.getElementById("video")
+		videoDiv.src = links[0]
+		videoDiv.load()
+		console.log(videoDiv)
+		function cycleLink(inc) {
+			index += inc
+			if (index > links.length - 1) {
+				index = 0
+			}
+			if (index < 0) {
+				index = links.length - 1
+			}
+			videoDiv.src = links[index]
+			videoDiv.load()
+			console.log(videoDiv.src)
+		}
+	</script>
+
+</body>
 
 </html>
