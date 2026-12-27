@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>The Dogspel</title>
+<link href="/style.css" rel="stylesheet" type="text/css" media="all">
+</head>
+
+<style>
+  .simpleSegment {
+	background-color: rgb(0,0,0,0.75);
+	
+	border: 10px inset rgb(0,255,255,0.25);
+	padding: 10px;
+	box-sizing: border-box;
+  }
+  .button {
+	background-image: linear-gradient(to top, grey, white);
+	width: 160px;
+	height: 25px;
+	text-align: center;
+	margin: auto;
+	margin-bottom: -15px;
+	color: grey;
+  }
+  .button:hover {
+	width: 165px;
+  }
+  .clickableimage:hover {
+	width: 110px;
+	height: 110px;
+	margin-bottom: -5px;
+	margin-top: -5px;
+	margin-left: -5px;
+	margin-right: -5px;
+  }
+  .sideGradients {
+	width: 10%;
+	height: 100vh;
+	float: left;
+	position: fixed;
+	top: 0px;
+	z-index: -1;
+	background-image: linear-gradient(to right, rgb(8,8,32), rgb(0,0,0,0))
+  }
+
+  .panels {
+  	background-color: rgb(0,0,0,0.75);
+  	border: 5px double rgb(0,255,255,0.25); 
+  	box-sizing: border-box;
+  	border-radius: 25px;
+  }
+
+  .gameDisplay {
+  	width: 180px;
+  	height: 190px;
+  	background-color: rgb(0, 0, 0, 0.5);
+  	border: 5px solid rgb(0,255,255,0.25);
+  	float: left;
+  	margin: 20px;
+  }
+
+  </style>
+
+<body style = "padding: 0px; margin: 0px;">
+	<div class = sideGradients></div> 
+  <div class = sideGradients style="background-image: linear-gradient(to left, rgb(8,8,32), rgb(0,0,0,0)); float: right; margin-left: 90%;"></div>
+	<div id = banner style = "width: 800px; height: 150px; margin-left: auto; margin-right: auto; margin-top: 10px; margin-bottom: -10px; border:4px inset rgb(0,255,255,0.25); background-color: rgb(0,0,0); border-radius: 15px 15px 0 0;">
+		<a href="/index.html"><img src="/images/banner.png" height = 165></a>
+	</div>
+	<div style = "width: 800px; height: fit-content; margin-left: auto; margin-right: auto; margin-top: 10px; border: 4px inset rgb(0,255,255,0.25); background-color: rgb(255,255,255,0.1); border-radius: 0 0 15px 15px;">
+		<h1 style="text-align: center;">The Dogspel</h1>
+		<div style = "margin-left: auto; margin-right: auto; width: 95%;">
+			<img src="dogspelGallery/dogspelGame.png" style="width: 100%;">
+		</div>
+			
+
+		<hr>
+		<p>
+			This is <b><i>The Dogspel.</i></b> As the name suggests, it's a game about a dog... who writes a gospel.
+			<br>
+			As of now, The Dogspel has no confirmed timeframe for release - it's ready when it's ready. 
+		</p>
+		<hr>
+		<h2>Overview</h2>
+		<p>
+			<b><i>The Dogspel</i></b> is a story driven game that follows <b><i>Mirandai</i></b>, a letter courier living in first century Anatolia. The player controls her journey through the story when she meets <b><i>Yeshua ben Yosef</i></b> (Otherwise known as <b><i>Jesus H. Christ.</i></b> Yeah, that guy.)
+			<br>
+			The Dogspel takes place in an alternate history version of the ancient world. Follow with Mirandai as she deals with the Roman oppression of her people, her growing faith, and her changing life amidst meeting The Christ.
+		</p>
+		<hr>
+		<h1>DISCLAIMER.</h1>
+		<p>
+			Hey so, just an FYI, I'm agnostic. The Dogspel is a fun "what if" history scenario that exists in the broader setting of many of my stories, all of which have a whole lot of alternate-history elements.
+			<br><br>
+			Simply put, I'm trying to make a good story for <b><i>everyone</i></b> to enjoy, regardless of faith. <b><i>This isn't meant to be just "a Bible game"</i></b>
+		</p>
+		<hr>
+		<p><a href="https://www.love2d.org">Made with LÖVE</a></p>
+		<hr>
+		<h2 style="text-align: center;">Gallery</h2>
+		<h2 style="text-align: center;">Gallery</h2>
+		<div style="width: fit-content; margin-left: auto; margin-right: auto;">
+			<a href="dogspelGallery/IMG_20261012_182217_490.jpg" target="_blank" rel="noopener noreferrer"><img src="dogspelGallery/IMG_20261012_182217_490.jpg" height=300></a>
+			<a href="dogspelGallery/mirandai.webp" target="_blank" rel="noopener noreferrer"><img src="dogspelGallery/mirandai.webp" height=300></a>
+		</div>
+		<div style="width: fit-content; margin-left: auto; margin-right: auto;">
+			<a href="dogspelGallery/sheeple.png" target="_blank" rel="noopener noreferrer"><img src="dogspelGallery/sheeple.png" height=300></a>
+		</div>
+
+		<div style="width: fit-content; margin-left: auto; margin-right: auto;">
+			<video controls><source src="https://media.discordapp.net/attachments/789327111152074753/1586583152724410499/All_Around_Me_6D10B5C.mp4?ex=6b31d434&is=6b3082b4&hm=a9ae4daa3d77bf74ac8bff58bc4314d40b961c7d1a428eaeeb6b5b592bd75082&" type="video/mp4" height = 400></video>
+				<p><a href="https://www.youtube.com/watch?v=c4Z2rVY8i6Y"> Full Song - "All Around Me" by Flyleaf.</a></p>
+				<p>Kinda wish i finished this before 2027 <3</p>
+		</div>
+
+		<br>
+	</div>
+
+</body>
+
+</html>
